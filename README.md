@@ -16,7 +16,7 @@ A production-ready Python project demonstrating clean architecture, strict typin
 ## Installation
 
 ```bash
-git clone https://github.com/yourname/employee-management.git
+git clone https://github.com/cherryaugusta/employee-management.git
 cd employee-management
 python -m venv .venv
 source .venv/bin/activate
